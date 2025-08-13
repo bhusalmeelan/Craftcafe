@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gallery - CraftCafe Bakery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Gallery</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="catering.html">Catering</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="gallery">
+    <h2>Inside Our Kitchen</h2>
+    <div class="thumbnails">
+      <img src="images/bread1.jpg" alt="Sourdough loaf" onclick="openModal(this)">
+      <img src="images/pastry1.jpg" alt="Fresh pastries" onclick="openModal(this)">
+    </div>
+    <div id="modal" class="modal" onclick="closeModal()">
+      <img id="modal-img" src="" alt="">
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CraftCafe Bakery</p>
+  </footer>
+</body>
+</html>
